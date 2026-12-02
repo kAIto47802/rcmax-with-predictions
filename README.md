@@ -21,9 +21,22 @@
   <a href="https://arxiv.org/abs/2606.13133">
     <img src="https://img.shields.io/badge/arXiv-2606.13133-b31b1b.svg" alt="arXiv" />
   </a>
+  <br />
   <a href="https://neurips.cc/virtual/2026/loc/sydney/poster/153033">
-    <img src="https://img.shields.io/badge/NeurIPS-2026-68438a.svg" alt="NeurIPS 2026" />
+    <img src="https://img.shields.io/badge/NeurIPS%202026-Project%20Page-68438a.svg" alt="NeurIPS 2026" />
   </a>
+  <a href="https://neurips.cc/media/PosterPDFs/NeurIPS%202026/153033.png?t=1796151045.7773275">
+    <img src="https://img.shields.io/badge/NeurIPS%202026-Poster-68438a.svg" alt="NeurIPS Poster" />
+  </a>
+  <a href="https://neurips.cc/media/neurips-2026/Slides/153033.pdf">
+    <img src="https://img.shields.io/badge/NeurIPS%202026-Slides-68438a.svg" alt="NeurIPS Slides" />
+  </a>
+</div>
+
+<br />
+
+<div align="center">
+  <img width="100%" alt="neurips-2026-poster" src="https://github.com/user-attachments/assets/6813af97-a49d-4ea9-b6e9-bd5146247190" />
 </div>
 
 <br />
